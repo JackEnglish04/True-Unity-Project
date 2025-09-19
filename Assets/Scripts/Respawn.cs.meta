@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4212612e5419bbc44bd07b0f65271f93
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Player: {fileID: 8892180196054700412, guid: 71c43730a9653a74f83aec2bb0a7ea55,
+      type: 3}
+  - respawnPoint: {fileID: 5013336347521140434, guid: c7baa6b86ce69834690213298e7772a9,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
